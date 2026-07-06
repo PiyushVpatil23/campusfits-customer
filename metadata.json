@@ -1,0 +1,6 @@
+{
+  "name": "CampusFits",
+  "description": "Fashion Discovery Platform for college students. Discover trending fits, compare prices across top platforms, and grab the best deals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
